@@ -4,6 +4,10 @@ app = Flask(__name__)
 player = "勇者"
 
 @app.route("/")
+def menu():
+   return render_template("menu.html",player=player)
+   
+@app.route("/index")
 def index():
  return render_template("index.html", player="勇者",
                            hp=80, items=["剣", "盾", "薬草","地図"])
@@ -12,7 +16,8 @@ def index():
 
 @app.route("/walk")
 def walk():
-    return"勇者は森にあるいた。"
+     return render_template("walk.html", player=player,
+                               message="森を歩いた。")
 
 @app.route("/battle")
 def battle():
