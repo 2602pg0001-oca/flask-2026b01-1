@@ -1,0 +1,14 @@
+<h1>{{ player }} の冒険</h1>
+<p>HP: {{ hp }}</p>
+{% if hp < 30 %}
+    <p>HPが少なくなっています。</p>
+{% else %}
+    <p>まだ戦えます。</p>
+{% endif %}
+<h2>持ち物</h2>
+<ul>
+{% for item in items %}
+    <li>{{ item }}</li>
+{% endfor %}
+</ul>
+

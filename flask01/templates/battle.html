@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}戦闘{% endblock %}
+{% block content %}
+<h1>敵が現れた！</h1>
+<ul>
+{% for enemy in enemies %}
+    <li>{{ enemy.name }}：HP {{ enemy.hp }}</li>
+{% endfor %}
+</ul>
+<p><a href="{{ url_for('index') }}">メニューへ戻る</a></p>
+{% endblock %}
+

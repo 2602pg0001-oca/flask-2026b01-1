@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ player }} の行動メニュー</h1>
+<ul>
+    <li><a href="{{ url_for('walk') }}">歩く</a></li>
+    <li><a href="{{ url_for('battle') }}">戦う</a></li>
+    <li><a href="{{ url_for('rest') }}">休む</a></li>
+</ul>
+{% endblock %}
+
